@@ -1,6 +1,6 @@
 ## API接口
 * [hesonogoma](https://github.com/node-stock/ns-findata/wiki/hesonogoma-API)
-    * [hesonogoma接口返回值说明](https://github.com/node-stock/ns-findata/blob/master/src/lib/api/hesonogoma.md)
+    * [返回值](https://github.com/node-stock/ns-findata/blob/master/src/lib/api/hesonogoma.md)
 * [楽天](https://github.com/node-stock/ns-findata/blob/master/src/lib/api/hesonogoma.md)
 
 ## Migration Guide
